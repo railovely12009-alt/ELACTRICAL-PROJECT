@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="CART.CSS">
+  <link rel="stylesheet" href="style.css">
+
+  <title>Your Cart</title>
+  
+</head>
+<body>
+    <SCRipt SRC="elactrical.js"></SCRipt>
+ <header>
+    <nav class="navbar">
+       <li>
+        <button onclick="go"><a href="index.html"><img src="img/OIP (1).webp" alt="go to back" width="30px" height="20px"></a></button>
+      </li>
+    <h2>M.P ELACTRICAL STORE</h2>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="shop.html">Shopping</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li>
+        <a href="cart.html" class="cart">
+          🛒 <span id="cart-count">0</span>
+        </a>
+      </li>
+      <!-- Search -->
+      <li class="search-box">
+        <input type="text" placeholder="Search...">
+        <button>Search</button>
+      </li>
+    </ul>
+    <span class="menu-btn" onclick="toggleMenu()">☰</span>
+  </nav>
+  </header>
+  <main>
+     <div class="product">
+    <img src="img/whatch/citizen quartz.webp" alt="img">
+      <h3>citizen quartz</h3>
+      <p>₹575</p>
+       <button onclick="order"><a href="buynow.html"><b>BUY NOW</b></a></button>
+   </div>
+   <div class="product">
+    <img src="img/whatch/smart watch.jpg" alt="img">
+      <h3>  fossil smart watch</h3>
+      <p>₹370</p>
+       <button onclick="order"><a href="buynow.html"><b>BUY NOW</b></a></button>
+   </div>
+    <div class="product">
+    <img src="img/phone/realme 13pero.png" alt="img">
+      <h3>realme 13pero</h3>
+      <p>₹56870</p>
+     <button onclick="order"><a href="buynow.html"><b>BUY NOW</b></a></button>
+      
+    </div> <div class="product">
+    <img src="img/phone/realmec67.png" alt="img">
+      <h3>realmec 67</h3>
+      <p>₹57658</p>
+      <button onclick="order"><a href="buynow.html"><b>BUY NOW</b></a></button>
+      
+    </div>
+    <div class="product">
+    <img src="img/laptop/toshiba.webp" alt="img">
+      <h3>toshiba</h3>
+      <p>₹7866</p>
+        <button onclick="order"><a href="buynow.html"><b>BUY NOW</b></a></button>
+    </div>
+  </main>
+
+ <button class="btn" onclick="goBack()">← Continue Shopping</button>
+  
+</body>
+</html>
